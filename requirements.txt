@@ -1,0 +1,7 @@
+azure-storage-blob
+python-dotenv
+fastapi
+transformers
+uvicorn
+pydantic
+torch
